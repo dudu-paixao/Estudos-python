@@ -6,6 +6,7 @@ Repositório dedicado aos meus estudos de lógica de programação e desenvolvim
 
 - `media.py`: Cálculo de média aritmética simples entre duas notas com estrutura condicional (`if/else`) para verificar aprovação ou recuperação.
 - `tabuada.py`: Gerador de tabuada usando ciclo `for` com validação de entrada via `while`.
+- `analisador_notas.py`: Processamento de listas de notas com função própria para calcular média, maior e menor valor.
 ## 🛠️ Tecnologias utilizadas
 
 - Python 3

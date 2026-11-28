@@ -5,7 +5,7 @@ Repositório dedicado aos meus estudos de lógica de programação e desenvolvim
 ## 📂 Exercícios
 
 - `media.py`: Cálculo de média aritmética simples entre duas notas com estrutura condicional (`if/else`) para verificar aprovação ou recuperação.
-
+- `tabuada.py`: Gerador de tabuada usando ciclo `for` com validação de entrada via `while`.
 ## 🛠️ Tecnologias utilizadas
 
 - Python 3
